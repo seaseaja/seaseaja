@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="236" viewBox="0 0 860 236" role="img" aria-label="A pixel black cat hopping back and forth">
+<style>
+  .run  { animation: run 12s linear infinite; }
+  .face { transform-box: fill-box; transform-origin: 50% 50%; animation: face 12s steps(1) infinite; }
+  .hop  { transform-box: fill-box; transform-origin: 50% 100%; animation: hop .8s cubic-bezier(.3,0,.4,1) infinite; }
+  .shadow { transform-box: fill-box; transform-origin: 50% 50%; animation: shadow .8s cubic-bezier(.3,0,.4,1) infinite; }
+  .blink { animation: blink 4s steps(1) infinite; }
+  .tw   { animation: tw 2.4s steps(1) infinite; opacity: 0; }
+  @keyframes run {
+    0%   { transform: translateX(60px); }
+    45%  { transform: translateX(684px); }
+    50%  { transform: translateX(684px); }
+    95%  { transform: translateX(60px); }
+    100% { transform: translateX(60px); }
+  }
+  @keyframes face { 0% { transform: scaleX(1); } 47.5% { transform: scaleX(-1); } 97.5% { transform: scaleX(1); } }
+  @keyframes hop {
+    0%   { transform: translateY(0) scale(1.12, .84); }
+    15%  { transform: translateY(-6px) scale(.94, 1.08); }
+    50%  { transform: translateY(-44px) scale(1, 1); }
+    82%  { transform: translateY(-4px) scale(.96, 1.05); }
+    100% { transform: translateY(0) scale(1.12, .84); }
+  }
+  @keyframes shadow {
+    0%, 100% { transform: scale(1); opacity: .35; }
+    50%      { transform: scale(.55); opacity: .15; }
+  }
+  @keyframes blink { 0% { opacity: 0; } 92% { opacity: 1; } 96% { opacity: 0; } }
+  @keyframes tw { 0% { opacity: 0; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) {
+    .run, .face, .hop, .shadow, .blink, .tw { animation: none; }
+    .run { transform: translateX(372px); }
+    .tw { opacity: 1; }
+  }
+</style>
+<rect width="860" height="236" rx="18" fill="#f7f1e6"/>
+<g fill="#e6dccb">
+  <rect x="24" y="204" width="812" height="4"/>
+  <rect x="70" y="216" width="24" height="4"/><rect x="190" y="216" width="12" height="4"/><rect x="330" y="216" width="32" height="4"/><rect x="520" y="216" width="16" height="4"/><rect x="640" y="216" width="28" height="4"/><rect x="780" y="216" width="12" height="4"/>
+</g>
+<g fill="#d9cfc0"><rect x="150" y="224" width="6" height="6"/><rect x="145" y="218" width="3" height="3"/><rect x="150" y="216" width="3" height="3"/><rect x="155" y="216" width="3" height="3"/><rect x="160" y="218" width="3" height="3"/></g><g fill="#d9cfc0"><rect x="420" y="228" width="6" height="6"/><rect x="415" y="222" width="3" height="3"/><rect x="420" y="220" width="3" height="3"/><rect x="425" y="220" width="3" height="3"/><rect x="430" y="222" width="3" height="3"/></g><g fill="#d9cfc0"><rect x="700" y="224" width="6" height="6"/><rect x="695" y="218" width="3" height="3"/><rect x="700" y="216" width="3" height="3"/><rect x="705" y="216" width="3" height="3"/><rect x="710" y="218" width="3" height="3"/></g>
+<g class="tw" style="animation-delay:0s" fill="#f4b942"><rect x="110" y="42" width="4" height="12"/><rect x="106" y="46" width="12" height="4"/></g><g class="tw" style="animation-delay:0.6s" fill="#e88aa0"><rect x="300" y="26" width="4" height="12"/><rect x="296" y="30" width="12" height="4"/></g><g class="tw" style="animation-delay:1.2s" fill="#f4b942"><rect x="560" y="48" width="4" height="12"/><rect x="556" y="52" width="12" height="4"/></g><g class="tw" style="animation-delay:1.8s" fill="#8ab6e8"><rect x="760" y="30" width="4" height="12"/><rect x="756" y="34" width="12" height="4"/></g><g class="tw" style="animation-delay:0.9s" fill="#8ab6e8"><rect x="430" y="66" width="4" height="12"/><rect x="426" y="70" width="12" height="4"/></g>
+<g class="run">
+  <ellipse class="shadow" cx="58" cy="202" rx="48" ry="6" fill="#2b2420"/>
+  <g transform="translate(0 76)">
+    <g class="face">
+      <g class="hop">
+        <path d="M24 0h12v4h-12zM24 4h12v4h-12zM24 8h16v4h-16zM24 12h16v4h-16zM56 12h12v4h-12zM24 16h16v4h-16zM52 16h20v4h-20zM92 16h12v4h-12zM24 20h16v4h-16zM52 20h20v4h-20zM88 20h16v4h-16zM24 24h20v4h-20zM48 24h56v4h-56zM24 28h20v4h-20zM48 28h56v4h-56zM24 32h20v4h-20zM48 32h56v4h-56zM24 36h20v4h-20zM48 36h56v4h-56zM24 40h80v4h-80zM20 44h52v4h-52zM76 44h16v4h-16zM96 44h12v4h-12zM16 48h56v4h-56zM76 48h16v4h-16zM96 48h12v4h-12zM16 52h56v4h-56zM76 52h16v4h-16zM96 52h12v4h-12zM12 56h96v4h-96zM12 60h96v4h-96zM8 64h100v4h-100zM8 68h100v4h-100zM8 72h96v4h-96zM8 76h92v4h-92zM4 80h100v4h-100zM4 84h100v4h-100zM4 88h104v4h-104zM0 92h24v4h-24zM28 92h80v4h-80zM0 96h20v4h-20zM36 96h76v4h-76zM0 100h20v4h-20zM40 100h36v4h-36zM88 100h24v4h-24zM0 104h16v4h-16zM40 104h24v4h-24zM92 104h24v4h-24zM0 108h16v4h-16zM40 108h24v4h-24zM96 108h20v4h-20zM4 112h8v4h-8zM40 112h20v4h-20zM104 112h8v4h-8zM40 116h20v4h-20zM40 120h20v4h-20zM44 124h12v4h-12z" fill="#141414"/>
+        <g class="blink" fill="#141414">
+          <rect x="72" y="44" width="4" height="12"/>
+          <rect x="92" y="44" width="4" height="12"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</g>
+</svg>
