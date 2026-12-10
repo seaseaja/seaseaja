@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portofolio-chelsea-phi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7652C8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://chelsea-arlyn.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7652C8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/chelsea-arlyn-575151303/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/archrllx"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
@@ -41,7 +41,7 @@
 | [**Lumora**](https://github.com/seaseaja/lumora) · [live](https://lumora-mu-ruddy.vercel.app) | Tarot, Destiny Matrix & WhatsApp chat analysis with an ML closeness model, Midtrans payments, admin 2FA | FastAPI · PostgreSQL · scikit-learn |
 | [**Dengar Rakyat**](https://github.com/seaseaja/dengar-rakyat) | Citizen complaint platform with region-scoped roles, audit log and four security iterations | Next.js 16 · TypeScript · MySQL |
 | [**KarrirPath**](https://github.com/seaseaja/Karrir-Path) | Career platform: jobs, mentorship, AI mentor chat and AI career roadmaps | Next.js · NextAuth · Prisma · Gemini |
-| [**Portfolio**](https://github.com/seaseaja/Portofolio-Chelsea) · [live](https://portofolio-chelsea-phi.vercel.app) | My animated personal site | Next.js · GSAP |
+| [**Portfolio**](https://github.com/seaseaja/Portofolio-Chelsea) · [live](https://chelsea-arlyn.vercel.app) | My animated personal site | Next.js · GSAP |
 | [**CommuterLink Nusantara**](https://github.com/seaseaja/Project-Website-Commuter-Link-Nusantara) | Lost & found system for KRL passengers and station staff | PHP · MySQL · Bootstrap |
 | [**IkanKu**](https://github.com/seaseaja/Ikanku) | Fresh-fish "jastip" marketplace app | Kotlin · Jetpack Compose · Room |
 | [**Inventori**](https://github.com/seaseaja/inventori) | Inventory management with tests & CI | FastAPI · SQLModel · pytest |
